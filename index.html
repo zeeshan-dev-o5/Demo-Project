@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velocity-X | Defy Every Ounce</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Work+Sans:ital,wght@0,300;0,700;0,900;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- SVG Noise Overlay layer -->
+    <svg id="noise-overlay" class="pointer-events-none fixed inset-0 z-50 w-full h-full opacity-30 mix-blend-overlay">
+        <filter id="noiseFilter">
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#noiseFilter)" />
+    </svg>
+
+    <!-- Deep Parallax Ghost Text -->
+    <div class="ghost-typography" id="ghost-text">VELOCITY</div>
+
+    <!-- Pinned 3D Canvas -->
+    <div id="canvas-container"></div>
+
+    <!-- Video background block -->
+    <div class="kinetic-video-bg"></div>
+
+    <!-- Glowing Heat Map Overlay -->
+    <div class="heat-map-glow"></div>
+
+    <main class="scroll-wrapper">
+
+        <!-- Section 1: The Launch -->
+        <section class="scroll-section" id="section-1">
+            <div class="content-block">
+                <h2>Defy Every Ounce.</h2>
+                <p>The Apex-1 is forged for those who refuse to stay grounded. Ultralight carbon meets aggressive
+                    momentum.</p>
+            </div>
+        </section>
+
+        <!-- Section 2: The Anatomy -->
+        <section class="scroll-section align-right" id="section-2">
+            <div class="content-block dark-text">
+                <h2>Shatter The Limits.</h2>
+                <p>12 distinct composite layers working in absolute unison. Precision-engineered hyper-foam guarantees
+                    zero energy loss.</p>
+            </div>
+        </section>
+
+        <!-- Section 3: The Core -->
+        <section class="scroll-section" id="section-3">
+            <div class="content-block">
+                <h2>Ignite Your Engine.</h2>
+                <p>A reactive heat map of the sole reveals unprecedented shock dispersion. The harder you strike, the
+                    faster you launch.</p>
+            </div>
+        </section>
+
+        <!-- Section 4: Kinetic Energy -->
+        <section class="scroll-section align-right" id="section-4">
+            <div class="content-block">
+                <h2>Unleash Pure Velocity.</h2>
+                <p>Tested at terminal velocity. The Apex-1 grips the pavement before launching you 200mph forward.</p>
+            </div>
+        </section>
+
+        <!-- Section 5: The Final Form -->
+        <section class="scroll-section center" id="section-5">
+            <div class="content-block dark-text">
+                <h2 class="massive-text">Conquer The Pavement.</h2>
+                <a href="#products" class="cta-button">View Collection</a>
+            </div>
+        </section>
+
+        <!-- Section 6: Dummy Products -->
+        <section class="products-section" id="products">
+            <h2 class="dark-text products-title">The Velocity-X Collection</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image mock-img-1"></div>
+                    <h3 class="product-name">Apex-1 Pro</h3>
+                    <p class="product-price">$285.00</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-image mock-img-2"></div>
+                    <h3 class="product-name">Apex-1 Elite</h3>
+                    <p class="product-price">$320.00</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-image mock-img-3"></div>
+                    <h3 class="product-name">Velocity Strider</h3>
+                    <p class="product-price">$195.00</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-image mock-img-4"></div>
+                    <h3 class="product-name">Kinetic Spike</h3>
+                    <p class="product-price">$175.00</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
